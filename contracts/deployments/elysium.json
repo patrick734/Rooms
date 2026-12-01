@@ -1,0 +1,12 @@
+{
+  "network": "elysium",
+  "chainId": 99901,
+  "owner": "0xb08aBe37b9DD68cc6916061F05b8E75c4C5b5F31",
+  "treasury": "0xb08aBe37b9DD68cc6916061F05b8E75c4C5b5F31",
+  "keyStartPrice": "10000000000000000",
+  "startBlock": 14665711,
+  "RoomKeys": "0x981BE734871827A59DD93bC2B2d783Ad6bD8C26f",
+  "RoomAccess": "0x1e275Bde55781fCf8F0AE1b66513F13990D47f0D",
+  "SplitterFactory": "0xCBF2318c2e64cB464BEB2dE988d3F0eDa46D1308",
+  "RoomsSwapRouter": "0xf29D772Bb9dFd9d07a07332Af8AAceA7e40f8d36"
+}

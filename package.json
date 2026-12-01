@@ -1,0 +1,14 @@
+{
+  "name": "rooms",
+  "private": true,
+  "workspaces": ["packages/*", "web", "services/*"],
+  "scripts": {
+    "dev": "npm run dev -w web",
+    "build": "npm run build -w web",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "migrate": "npm run migrate -w @rooms/core",
+    "seed": "npm run seed -w @rooms/core",
+    "realtime": "npm run start -w @rooms/realtime",
+    "indexer": "npm run start -w @rooms/indexer"
+  }
+}

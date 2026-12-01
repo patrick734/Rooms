@@ -1,0 +1,21 @@
+[profile.default]
+src = "src"
+test = "test"
+script = "script"
+libs = ["lib", "node_modules"]
+solc_version = "0.8.26"
+optimizer = true
+optimizer_runs = 2000
+via_ir = true
+evm_version = "cancun"
+remappings = [
+  "@openzeppelin/contracts/=node_modules/@openzeppelin/contracts/",
+  "forge-std/=lib/forge-std/src/",
+  "@uniswap/v4-core/=node_modules/@uniswap/v4-core/",
+]
+
+[fuzz]
+runs = 1000
+
+[lint]
+lint_on_build = false

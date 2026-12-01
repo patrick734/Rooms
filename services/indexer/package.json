@@ -1,0 +1,8 @@
+{
+  "name": "@rooms/indexer",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "tsx src/indexer.ts", "typecheck": "tsc --noEmit" },
+  "dependencies": { "@rooms/core": "*", "ioredis": "5.8.2", "viem": "2.57.19" },
+  "devDependencies": { "@types/node": "22.15.21", "tsx": "4.23.15", "typescript": "5.9.3" }
+}

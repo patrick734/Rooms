@@ -6,3 +6,6 @@ node_modules/
 .DS_Store
 .uploads/
 *.tsbuildinfo
+contracts/broadcast/
+contracts/cache/
+contracts/out/
